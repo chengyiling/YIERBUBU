@@ -4,6 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>一二和布布敲键盘 · YIERBUBU</title>
+    <!-- 桌面宠物窗口首次绘制前就强制透明，避免 Windows WebView2 透出黑框 -->
+    <style>
+      html,
+      body {
+        background: transparent !important;
+      }
+      #bear-scene {
+        background: transparent !important;
+      }
+    </style>
   </head>
   <body>
     <main class="bear-app">
